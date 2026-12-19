@@ -9,8 +9,9 @@ An open lesson pack for **M.Sc. Agriculture / Rural Development** classes.
 - **Lesson plan:** two 90-minute sessions and a 2-hour field practical, with timings and teacher actions
 - **Teacher notes:** the definition, the National Mission on Natural Farming, the four core practices (beejamrit, jeevamrit, acchadana, whapasa), and a comparison with conventional and organic farming
 - **Practical sheet:** jeevamrit and beejamrit recipes, method, safety notes and an observation log
-- **Worksheet:** comparison, recipe-scaling calculations and an evidence question, with answers you can show or hide
-- **Self-check quiz:** 12 questions with instant feedback that work on a phone
+- **Worksheet:** parts A to E climbing from Remember to Create, ending with design tasks; answers and marking guidance can be shown or hidden
+- **Bloom-aligned design:** every outcome, activity, worksheet question and quiz item is tagged Remember, Understand, Apply, Analyse, Evaluate or Create
+- **Self-check quiz:** 14 questions with instant feedback and a score by Bloom level
 - **Discussion case:** a gram sabha role-play set in Boreya, Ranchi district (an illustrative scenario), with evidence cards
 - **Assessment:** a reflective assignment with a rubric
 - **References:** peer-reviewed and government sources
